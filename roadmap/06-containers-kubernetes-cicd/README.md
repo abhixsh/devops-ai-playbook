@@ -133,3 +133,51 @@ It stays `Pending`. Answer: why? Which component would add `nvidia.com/gpu` to a
 7. What is an operator, and what's a custom resource?
 8. When would you pick Slurm over Kubernetes?
 9. What are the stages of a CI pipeline for a container?
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 39 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| Cilium | Kubernetes Networking & Identity | High | Deep | Not yet | None |
+| CoreDNS | Kubernetes Networking & Identity | High | Deep | Not yet | None |
+| Gateway API | Kubernetes Networking & Identity | High | Deep | Not yet | [Mentioned](../../interview-prep/16-more-questions.md) |
+| MetalLB | Kubernetes Networking & Identity | High | Deep | Not yet | None |
+| Istio | Kubernetes Networking & Identity | High | Deep | Not yet | [Mentioned](../../interview-prep/18-devops-sre-cloud-concepts.md) |
+| ExternalDNS | Kubernetes Networking & Identity | High | Deep | Not yet | None |
+| Crossplane | Platform Engineering | High | Practical | Not yet | None |
+| Backstage | Platform Engineering | High | Practical | Not yet | None |
+| OpenChoreo | Platform Engineering | High | Awareness | Not yet | None |
+| KubeVela | Platform Engineering | High | Awareness | Not yet | None |
+| Dapr | Platform Engineering | High | Awareness | Not yet | None |
+| Score | Platform Engineering | High | Awareness | Not yet | None |
+| Platform APIs | Platform Engineering | High | Practical | Not yet | None |
+| Golden paths | Platform Engineering | High | Practical | Not yet | None |
+| Developer self-service | Platform Engineering | High | Practical | Not yet | None |
+| KEDA | Cloud-native Scaling | Medium | Practical | Yes | None |
+| Karpenter | Cloud-native Scaling | Medium | Practical | Not yet | [Mentioned](../../interview-prep/02-containers-and-orchestration.md) |
+| Vertical Pod Autoscaler | Cloud-native Scaling | Medium | Practical | Yes | [Mentioned](../../interview-prep/02-containers-and-orchestration.md) |
+| Cluster Autoscaler | Cloud-native Scaling | Medium | Practical | Yes | [Mentioned](../../interview-prep/02-containers-and-orchestration.md) |
+| Helm | Package Management | Core | Deep | Yes | [Yes](../../interview-prep/05-package-management.md#helm) |
+| Artifact Hub | Package Management | Core | Deep | Not yet | [Yes](../../interview-prep/05-package-management.md#artifact-hub) |
+| Docker | Containers & Orchestration | Core | Deep | Yes | [Yes](../../interview-prep/02-containers-and-orchestration.md#docker) |
+| Podman | Containers & Orchestration | Core | Deep | Not yet | [Yes](../../interview-prep/02-containers-and-orchestration.md#podman) |
+| Kubernetes | Containers & Orchestration | Core | Deep | Yes | [Yes](../../interview-prep/02-containers-and-orchestration.md#kubernetes) |
+| AKS | Containers & Orchestration | Core | Deep | Yes | [Yes](../../interview-prep/02-containers-and-orchestration.md#aks) |
+| EKS | Containers & Orchestration | Core | Deep | Yes | [Yes](../../interview-prep/02-containers-and-orchestration.md#eks) |
+| GKE | Containers & Orchestration | Core | Deep | Yes | [Yes](../../interview-prep/02-containers-and-orchestration.md#gke) |
+| Rancher | Containers & Orchestration | Core | Deep | Not yet | None |
+| Red Hat OpenShift | Containers & Orchestration | Core | Deep | Not yet | None |
+| GitLab | CI/CD & GitOps | Core | Practical | Not yet | [Yes](../../interview-prep/03-cicd-and-gitops.md#gitlab-cicd) |
+| Jenkins | CI/CD & GitOps | Core | Practical | Not yet | [Yes](../../interview-prep/03-cicd-and-gitops.md#jenkins) |
+| TeamCity | CI/CD & GitOps | Core | Practical | Not yet | [Yes](../../interview-prep/03-cicd-and-gitops.md#teamcity) |
+| Travis CI | CI/CD & GitOps | Core | Practical | Not yet | None |
+| GitHub Actions | CI/CD & GitOps | Core | Practical | Yes | [Yes](../../interview-prep/03-cicd-and-gitops.md#github-actions) |
+| Azure DevOps | CI/CD & GitOps | Core | Practical | Not yet | [Yes](../../interview-prep/03-cicd-and-gitops.md#azure-devops) |
+| Argo CD | CI/CD & GitOps | Core | Deep | Yes | [Yes](../../interview-prep/03-cicd-and-gitops.md#argo-cd) |
+| Flux CD | CI/CD & GitOps | Core | Deep | Not yet | [Yes](../../interview-prep/03-cicd-and-gitops.md#flux-cd) |
+| Argo Rollouts | CI/CD & GitOps | Core | Deep | Not yet | None |
+| CKA | Target certifications | n/a | Deep | Not yet | None |

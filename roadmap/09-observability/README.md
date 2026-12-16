@@ -106,3 +106,37 @@ Run the monitoring stage of the [DevOps + AIOps project](../../devops-aiops-proj
 ---
 
 This is the last lab. Mark the remaining boxes in [PROGRESS.md](../../PROGRESS.md) and keep up the weekly review of the inference project you chose in Layer 8.
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 25 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| Prometheus | Monitoring & Observability | Core | Practical | Yes | [Yes](../../interview-prep/08-monitoring-and-observability.md#prometheus) |
+| Grafana | Monitoring & Observability | Core | Practical | Yes | [Yes](../../interview-prep/08-monitoring-and-observability.md#grafana) |
+| Loki | Monitoring & Observability | Core | Practical | Not yet | [Yes](../../interview-prep/08-monitoring-and-observability.md#loki) |
+| Alloy | Monitoring & Observability | Core | Practical | Not yet | [Yes](../../interview-prep/08-monitoring-and-observability.md#alloy) |
+| Datadog | Monitoring & Observability | Core | Practical | Not yet | [Yes](../../interview-prep/08-monitoring-and-observability.md#datadog) |
+| New Relic | Monitoring & Observability | Core | Practical | Not yet | None |
+| CloudWatch | Monitoring & Observability | Core | Practical | Yes | [Mentioned](../../interview-prep/16-more-questions.md) |
+| ELK Stack | Monitoring & Observability | Core | Practical | Yes | [Yes](../../interview-prep/08-monitoring-and-observability.md#elk-stack) |
+| Nagios | Monitoring & Observability | Core | Practical | Not yet | [Yes](../../interview-prep/08-monitoring-and-observability.md#nagios) |
+| Netdata | Monitoring & Observability | Core | Practical | Not yet | [Yes](../../interview-prep/08-monitoring-and-observability.md#netdata) |
+| OpenTelemetry | Advanced Observability & SRE | Core | Practical | Yes | None |
+| OpenTelemetry Collector | Advanced Observability & SRE | Core | Practical | Not yet | None |
+| Tempo | Advanced Observability & SRE | Core | Practical | Not yet | None |
+| Jaeger | Advanced Observability & SRE | Core | Practical | Yes | None |
+| Mimir | Advanced Observability & SRE | Core | Practical | Not yet | [Mentioned](../../interview-prep/08-monitoring-and-observability.md) |
+| Alertmanager | Advanced Observability & SRE | Core | Practical | Not yet | [Mentioned](../../interview-prep/08-monitoring-and-observability.md) |
+| Pyroscope | Advanced Observability & SRE | Core | Awareness | Not yet | None |
+| Profiling | Advanced Observability & SRE | Core | Awareness | Not yet | None |
+| SLI/SLO practice | Advanced Observability & SRE | Core | Practical | Not yet | [Mentioned](../../interview-prep/18-devops-sre-cloud-concepts.md) |
+| Error budgets | Advanced Observability & SRE | Core | Practical | Not yet | [Mentioned](../../interview-prep/18-devops-sre-cloud-concepts.md) |
+| LitmusChaos | Resilience & Testing | Core | Practical | Not yet | None |
+| k6 | Resilience & Testing | Core | Practical | Not yet | None |
+| Velero | Resilience & Testing | Core | Practical | Not yet | None |
+| Load testing | Resilience & Testing | Core | Practical | Not yet | None |
+| Backup and restore testing | Resilience & Testing | Core | Practical | Not yet | None |

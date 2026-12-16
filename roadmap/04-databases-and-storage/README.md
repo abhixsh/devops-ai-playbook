@@ -94,3 +94,17 @@ Explain why the first run is slower, then estimate what the same effect looks li
 5. As an infra engineer, what are your four jobs for a RAG system's database?
 6. Object vs block vs file storage: which one would you use for model weights, a database disk, and a shared team folder?
 7. What are training checkpoints, and why does write speed matter for them?
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 5 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| SQL | Databases, Storage & Messaging | Core | Practical | Yes | [Yes](../../interview-prep/11-databases-storage-messaging.md#sql) |
+| MongoDB | Databases, Storage & Messaging | Core | Practical | Not yet | [Yes](../../interview-prep/11-databases-storage-messaging.md#mongodb) |
+| Redis | Databases, Storage & Messaging | Core | Practical | Not yet | [Yes](../../interview-prep/11-databases-storage-messaging.md#redis) |
+| MinIO | Databases, Storage & Messaging | Core | Practical | Not yet | [Yes](../../interview-prep/11-databases-storage-messaging.md#minio) |
+| RabbitMQ | Databases, Storage & Messaging | Core | Practical | Yes | [Yes](../../interview-prep/11-databases-storage-messaging.md#rabbitmq) |

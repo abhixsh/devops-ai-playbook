@@ -97,3 +97,20 @@ Answers: NVLink; NVLink Switch or the network fabric; RDMA; InfiniBand and RoCE.
 7. What does BGP do?
 8. What is RDMA, and why does it matter for AI clusters?
 9. InfiniBand vs RoCE: what's the difference?
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 8 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| NGINX | Networking & Web Servers | Core | Practical | Yes | [Yes](../../interview-prep/09-networking-and-web-servers.md#nginx) |
+| Apache HTTP Server | Networking & Web Servers | Core | Practical | Not yet | [Yes](../../interview-prep/09-networking-and-web-servers.md#apache-http-server) |
+| Cloudflare | Networking & Web Servers | Core | Practical | Not yet | [Yes](../../interview-prep/09-networking-and-web-servers.md#cloudflare) |
+| Amazon Route 53 | Networking & Web Servers | Core | Practical | Not yet | [Yes](../../interview-prep/09-networking-and-web-servers.md#amazon-route-53) |
+| ALB | Networking & Web Servers | Core | Practical | Yes | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| Nmap | Network Security | Core | Practical | Not yet | None |
+| Wireshark | Network Security | Core | Practical | Yes | None |
+| WireGuard | Network Security | Core | Practical | Not yet | None |

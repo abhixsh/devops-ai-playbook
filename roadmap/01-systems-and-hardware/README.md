@@ -95,3 +95,14 @@ If you can answer these without looking anything up, move on to the AI rows of t
 ## Notes
 
 Keep your answers and screenshots in a `notes/` folder in your fork. You'll reuse Lab 1.4 in Layer 8.
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 2 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| Proxmox VE | Cloud Platforms | Core | Practical | Not yet | [Yes](../../interview-prep/10-virtualization.md#proxmox-ve) |
+| Linux | Linux & Scripting | Core | Practical | Yes | [Yes](../../interview-prep/17-linux-and-networking-fundamentals.md#linux) |

@@ -80,3 +80,15 @@ Once the steps above are clear, continue with the [DevOps + LLM project with Doc
 5. Which phase is compute-bound and which is memory-bandwidth-bound?
 6. vLLM vs SGLang vs TensorRT-LLM: what does each one focus on?
 7. Name two model optimizations and two workload optimizations.
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 3 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| n8n | AI & Automation | Core | Practical | Not yet | [Yes](../../interview-prep/13-scripting-and-automation.md#n8n) |
+| Azure AI Foundry | AI & Automation | Core | Practical | Not yet | [Yes](../../interview-prep/14-cloud-ai-services.md#azure-ai-foundry) |
+| Azure OpenAI Service | AI & Automation | Core | Practical | Not yet | [Yes](../../interview-prep/14-cloud-ai-services.md#azure-openai-service) |

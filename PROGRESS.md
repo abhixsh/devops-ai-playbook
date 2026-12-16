@@ -107,3 +107,68 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] Reviewing an inference project's merged pull requests weekly
 - [ ] Reading code an AI agent generates before running it
 - [ ] Intentional issues in the DevOps and AIOps project found and fixed
+
+### Skills wall: target certifications
+- [ ] CKA (Layer 6)
+- [ ] Terraform Associate (Layer 5)
+- [ ] AWS Solutions Architect (Layer 5)
+- [ ] Azure AZ-104 (Layer 5)
+
+### Skills wall: high priority categories
+- [ ] Kubernetes Networking & Identity (9 tools, page 1)
+- [ ] Platform Engineering (9 tools, page 2)
+- [ ] Kubernetes Security & Policy (9 tools, page 2)
+
+### Skills wall: medium priority categories
+- [ ] Infrastructure Automation (5 tools, page 1)
+- [ ] Cloud-native Scaling (4 tools, page 1)
+
+### Skills wall: core categories
+- [ ] AWS Architecture (15 tools, page 1)
+- [ ] Cloud Platforms (5 tools, page 1)
+- [ ] Package Management (2 tools, page 1)
+- [ ] Azure Architecture (12 tools, page 1)
+- [ ] Cloud & FinOps (5 tools, page 1)
+- [ ] Containers & Orchestration (8 tools, page 1)
+- [ ] Infrastructure as Code (4 tools, page 1)
+- [ ] Databases, Storage & Messaging (5 tools, page 1)
+- [ ] Networking & Web Servers (5 tools, page 1)
+- [ ] Monitoring & Observability (10 tools, page 2)
+- [ ] Advanced Observability & SRE (10 tools, page 2)
+- [ ] Resilience & Testing (5 tools, page 2)
+- [ ] CI/CD & GitOps (9 tools, page 2)
+- [ ] DevSecOps & Security Testing (7 tools, page 3)
+- [ ] Supply-chain Security (7 tools, page 3)
+- [ ] SAST (Static Code Analysis) (4 tools, page 3)
+- [ ] Network Security (3 tools, page 3)
+- [ ] Secrets Management (4 tools, page 3)
+- [ ] Dependency Scanning (SCA) (4 tools, page 3)
+- [ ] DAST & Pen Testing (3 tools, page 3)
+- [ ] Compliance & Hardening (4 tools, page 3)
+- [ ] Version Control (3 tools, page 4)
+- [ ] Languages & Frameworks (7 tools, page 4)
+- [ ] Linux & Scripting (2 tools, page 4)
+- [ ] AI & Automation (3 tools, page 4)
+
+### Interview prep
+- [ ] 01 Cloud Platforms (21 questions)
+- [ ] 02 Containers and Orchestration (38 questions)
+- [ ] 03 CI/CD and GitOps (45 questions)
+- [ ] 04 Infrastructure as Code (29 questions)
+- [ ] 05 Package Management (11 questions)
+- [ ] 06 Secrets Management (16 questions)
+- [ ] 07 DevSecOps and Security Testing (28 questions)
+- [ ] 08 Monitoring and Observability (42 questions)
+- [ ] 09 Networking and Web Servers (22 questions)
+- [ ] 10 Virtualization (6 questions)
+- [ ] 11 Databases, Object Storage and Messaging (26 questions)
+- [ ] 12 Programming and Development (35 questions)
+- [ ] 13 Scripting and Automation (11 questions)
+- [ ] 14 Cloud AI Services (10 questions)
+- [ ] 15 Version Control (18 questions)
+- [ ] 16 More Questions (Part 3) (82 questions)
+- [ ] 17 Linux and Networking Fundamentals (Part 4) (21 questions)
+- [ ] 18 DevOps, SRE and Cloud Concepts (Part 5) (15 questions)
+- [ ] 19 Scenario Questions (Part 6) (15 questions)
+
+Per-tool boxes are in [skills-wall/CHECKLIST.md](skills-wall/CHECKLIST.md).

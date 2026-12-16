@@ -92,3 +92,63 @@ Point an Argo CD Application at a folder of manifests in your fork. Change the r
 4. Name your cloud's service for: VMs, object storage, managed Kubernetes, managed Postgres.
 5. How does your cloud offer GPUs, and what is GPU quota?
 6. CI/CD vs GitOps: who pushes changes to the cluster in each?
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 51 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| Packer | Infrastructure Automation | Medium | Practical | Not yet | None |
+| OpenTofu | Infrastructure Automation | Medium | Awareness | Not yet | None |
+| Terragrunt | Infrastructure Automation | Medium | Practical | Not yet | None |
+| Atlantis | Infrastructure Automation | Medium | Practical | Not yet | None |
+| Renovate | Infrastructure Automation | Medium | Practical | Not yet | None |
+| IAM | AWS Architecture | Core | Deep | Yes | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| VPC | AWS Architecture | Core | Deep | Yes | [Mentioned](../../interview-prep/02-containers-and-orchestration.md) |
+| EC2 | AWS Architecture | Core | Deep | Yes | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| S3 | AWS Architecture | Core | Deep | Not yet | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| RDS | AWS Architecture | Core | Deep | Yes | [Mentioned](../../interview-prep/06-secrets-management.md) |
+| Lambda | AWS Architecture | Core | Deep | Yes | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| API Gateway | AWS Architecture | Core | Deep | Not yet | None |
+| Organizations | AWS Architecture | Core | Deep | Not yet | None |
+| Control Tower | AWS Architecture | Core | Deep | Not yet | None |
+| Transit Gateway | AWS Architecture | Core | Deep | Not yet | None |
+| PrivateLink | AWS Architecture | Core | Deep | Not yet | None |
+| CloudTrail | AWS Architecture | Core | Deep | Not yet | None |
+| GuardDuty | AWS Architecture | Core | Deep | Not yet | None |
+| Security Hub | AWS Architecture | Core | Deep | Not yet | None |
+| AWS Backup | AWS Architecture | Core | Deep | Not yet | None |
+| AWS | Cloud Platforms | Core | Practical | Yes | [Yes](../../interview-prep/01-cloud-platforms.md#aws) |
+| Azure | Cloud Platforms | Core | Practical | Yes | [Yes](../../interview-prep/01-cloud-platforms.md#microsoft-azure) |
+| DigitalOcean | Cloud Platforms | Core | Practical | Not yet | [Yes](../../interview-prep/01-cloud-platforms.md#digitalocean) |
+| Hostinger | Cloud Platforms | Core | Practical | Not yet | [Yes](../../interview-prep/01-cloud-platforms.md#hostinger) |
+| Entra ID | Azure Architecture | Core | Deep | Not yet | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| VNet | Azure Architecture | Core | Deep | Not yet | [Mentioned](../../interview-prep/02-containers-and-orchestration.md) |
+| NSG | Azure Architecture | Core | Deep | Not yet | [Mentioned](../../interview-prep/01-cloud-platforms.md) |
+| Azure Firewall | Azure Architecture | Core | Deep | Not yet | None |
+| Private Link | Azure Architecture | Core | Deep | Not yet | None |
+| Azure Functions | Azure Architecture | Core | Deep | Not yet | None |
+| Azure Policy | Azure Architecture | Core | Deep | Not yet | [Mentioned](../../interview-prep/16-more-questions.md) |
+| Management Groups | Azure Architecture | Core | Deep | Not yet | None |
+| Defender for Cloud | Azure Architecture | Core | Deep | Not yet | None |
+| Azure Monitor | Azure Architecture | Core | Deep | Not yet | None |
+| Log Analytics | Azure Architecture | Core | Deep | Not yet | None |
+| Recovery Services Vault | Azure Architecture | Core | Deep | Not yet | None |
+| Infracost | Cloud & FinOps | Core | Practical | Not yet | None |
+| AWS Cost Explorer | Cloud & FinOps | Core | Practical | Not yet | None |
+| Azure Cost Management | Cloud & FinOps | Core | Practical | Not yet | None |
+| Cost allocation | Cloud & FinOps | Core | Practical | Not yet | None |
+| Cloud governance | Cloud & FinOps | Core | Practical | Not yet | None |
+| Terraform | Infrastructure as Code | Core | Deep | Yes | [Yes](../../interview-prep/04-infrastructure-as-code.md#terraform) |
+| Ansible | Infrastructure as Code | Core | Deep | Yes | [Yes](../../interview-prep/04-infrastructure-as-code.md#ansible) |
+| CloudFormation | Infrastructure as Code | Core | Deep | Not yet | [Yes](../../interview-prep/04-infrastructure-as-code.md#aws-cloudformation) |
+| Azure Bicep | Infrastructure as Code | Core | Deep | Not yet | [Yes](../../interview-prep/04-infrastructure-as-code.md#azure-bicep) |
+| Git | Version Control | Core | Practical | Yes | [Yes](../../interview-prep/15-version-control.md#git) |
+| GitHub | Version Control | Core | Practical | Yes | [Yes](../../interview-prep/15-version-control.md#github) |
+| Bitbucket | Version Control | Core | Practical | Not yet | [Yes](../../interview-prep/15-version-control.md#bitbucket) |
+| Terraform Associate | Target certifications | n/a | Deep | Not yet | None |
+| AWS Solutions Architect | Target certifications | n/a | Deep | Not yet | None |
+| Azure AZ-104 | Target certifications | n/a | Deep | Not yet | None |

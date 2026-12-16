@@ -89,3 +89,20 @@ Open [GPU Puzzles](https://github.com/srush/GPU-Puzzles) in Colab and solve the 
 4. What is CUDA, in one sentence?
 5. Why are Docker, Kubernetes and Terraform written in Go rather than Python?
 6. In Lab 2.3, what would you have to check before deploying the agent's version?
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 8 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| Java | Languages & Frameworks | Core | Practical | Not yet | [Yes](../../interview-prep/12-programming-and-development.md#java) |
+| JavaScript | Languages & Frameworks | Core | Practical | Not yet | [Yes](../../interview-prep/12-programming-and-development.md#javascript) |
+| Node.js | Languages & Frameworks | Core | Practical | Yes | [Yes](../../interview-prep/12-programming-and-development.md#nodejs) |
+| React | Languages & Frameworks | Core | Practical | Yes | [Yes](../../interview-prep/12-programming-and-development.md#react) |
+| Angular | Languages & Frameworks | Core | Practical | Not yet | [Yes](../../interview-prep/12-programming-and-development.md#angular) |
+| Spring Boot | Languages & Frameworks | Core | Practical | Not yet | [Yes](../../interview-prep/12-programming-and-development.md#spring-boot) |
+| Laravel | Languages & Frameworks | Core | Practical | Not yet | [Yes](../../interview-prep/12-programming-and-development.md#laravel) |
+| Bash | Linux & Scripting | Core | Practical | Yes | [Yes](../../interview-prep/13-scripting-and-automation.md#bash) |

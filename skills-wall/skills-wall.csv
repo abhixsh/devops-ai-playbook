@@ -1,0 +1,187 @@
+page,page_title,category,priority,tool,roadmap_layer,suggested_depth,in_roadmap,interview_qa,interview_qa_file
+1,Cloud & Infrastructure,Target certifications,n/a,CKA,6,Deep,no,none,
+1,Cloud & Infrastructure,Target certifications,n/a,Terraform Associate,5,Deep,no,none,
+1,Cloud & Infrastructure,Target certifications,n/a,AWS Solutions Architect,5,Deep,no,none,
+1,Cloud & Infrastructure,Target certifications,n/a,Azure AZ-104,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,IAM,5,Deep,yes,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,AWS Architecture,Core,VPC,5,Deep,yes,mentioned,interview-prep/02-containers-and-orchestration.md
+1,Cloud & Infrastructure,AWS Architecture,Core,EC2,5,Deep,yes,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,AWS Architecture,Core,S3,5,Deep,no,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,AWS Architecture,Core,RDS,5,Deep,yes,mentioned,interview-prep/06-secrets-management.md
+1,Cloud & Infrastructure,AWS Architecture,Core,Lambda,5,Deep,yes,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,AWS Architecture,Core,API Gateway,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,Organizations,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,Control Tower,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,Transit Gateway,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,PrivateLink,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,CloudTrail,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,GuardDuty,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,Security Hub,5,Deep,no,none,
+1,Cloud & Infrastructure,AWS Architecture,Core,AWS Backup,5,Deep,no,none,
+1,Cloud & Infrastructure,Cloud Platforms,Core,AWS,5,Practical,yes,dedicated,interview-prep/01-cloud-platforms.md#aws
+1,Cloud & Infrastructure,Cloud Platforms,Core,Azure,5,Practical,yes,dedicated,interview-prep/01-cloud-platforms.md#microsoft-azure
+1,Cloud & Infrastructure,Cloud Platforms,Core,DigitalOcean,5,Practical,no,dedicated,interview-prep/01-cloud-platforms.md#digitalocean
+1,Cloud & Infrastructure,Cloud Platforms,Core,Hostinger,5,Practical,no,dedicated,interview-prep/01-cloud-platforms.md#hostinger
+1,Cloud & Infrastructure,Cloud Platforms,Core,Proxmox VE,1,Practical,no,dedicated,interview-prep/10-virtualization.md#proxmox-ve
+1,Cloud & Infrastructure,Package Management,Core,Helm,6,Deep,yes,dedicated,interview-prep/05-package-management.md#helm
+1,Cloud & Infrastructure,Package Management,Core,Artifact Hub,6,Deep,no,dedicated,interview-prep/05-package-management.md#artifact-hub
+1,Cloud & Infrastructure,Azure Architecture,Core,Entra ID,5,Deep,no,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,Azure Architecture,Core,VNet,5,Deep,no,mentioned,interview-prep/02-containers-and-orchestration.md
+1,Cloud & Infrastructure,Azure Architecture,Core,NSG,5,Deep,no,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,Azure Architecture,Core,Azure Firewall,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Private Link,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Azure Functions,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Azure Policy,5,Deep,no,mentioned,interview-prep/16-more-questions.md
+1,Cloud & Infrastructure,Azure Architecture,Core,Management Groups,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Defender for Cloud,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Azure Monitor,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Log Analytics,5,Deep,no,none,
+1,Cloud & Infrastructure,Azure Architecture,Core,Recovery Services Vault,5,Deep,no,none,
+1,Cloud & Infrastructure,Cloud & FinOps,Core,Infracost,5,Practical,no,none,
+1,Cloud & Infrastructure,Cloud & FinOps,Core,AWS Cost Explorer,5,Practical,no,none,
+1,Cloud & Infrastructure,Cloud & FinOps,Core,Azure Cost Management,5,Practical,no,none,
+1,Cloud & Infrastructure,Cloud & FinOps,Core,Cost allocation,5,Practical,no,none,
+1,Cloud & Infrastructure,Cloud & FinOps,Core,Cloud governance,5,Practical,no,none,
+1,Cloud & Infrastructure,Containers & Orchestration,Core,Docker,6,Deep,yes,dedicated,interview-prep/02-containers-and-orchestration.md#docker
+1,Cloud & Infrastructure,Containers & Orchestration,Core,Podman,6,Deep,no,dedicated,interview-prep/02-containers-and-orchestration.md#podman
+1,Cloud & Infrastructure,Containers & Orchestration,Core,Kubernetes,6,Deep,yes,dedicated,interview-prep/02-containers-and-orchestration.md#kubernetes
+1,Cloud & Infrastructure,Containers & Orchestration,Core,AKS,6,Deep,yes,dedicated,interview-prep/02-containers-and-orchestration.md#aks
+1,Cloud & Infrastructure,Containers & Orchestration,Core,EKS,6,Deep,yes,dedicated,interview-prep/02-containers-and-orchestration.md#eks
+1,Cloud & Infrastructure,Containers & Orchestration,Core,GKE,6,Deep,yes,dedicated,interview-prep/02-containers-and-orchestration.md#gke
+1,Cloud & Infrastructure,Containers & Orchestration,Core,Rancher,6,Deep,no,none,
+1,Cloud & Infrastructure,Containers & Orchestration,Core,Red Hat OpenShift,6,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,Cilium,6,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,CoreDNS,6,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,Gateway API,6,Deep,no,mentioned,interview-prep/16-more-questions.md
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,MetalLB,6,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,Istio,6,Deep,no,mentioned,interview-prep/18-devops-sre-cloud-concepts.md
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,ExternalDNS,6,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,SPIFFE,7,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,SPIRE,7,Deep,no,none,
+1,Cloud & Infrastructure,Kubernetes Networking & Identity,High,Workload identity,7,Deep,no,mentioned,interview-prep/02-containers-and-orchestration.md
+1,Cloud & Infrastructure,Infrastructure as Code,Core,Terraform,5,Deep,yes,dedicated,interview-prep/04-infrastructure-as-code.md#terraform
+1,Cloud & Infrastructure,Infrastructure as Code,Core,Ansible,5,Deep,yes,dedicated,interview-prep/04-infrastructure-as-code.md#ansible
+1,Cloud & Infrastructure,Infrastructure as Code,Core,CloudFormation,5,Deep,no,dedicated,interview-prep/04-infrastructure-as-code.md#aws-cloudformation
+1,Cloud & Infrastructure,Infrastructure as Code,Core,Azure Bicep,5,Deep,no,dedicated,interview-prep/04-infrastructure-as-code.md#azure-bicep
+1,Cloud & Infrastructure,Infrastructure Automation,Medium,Packer,5,Practical,no,none,
+1,Cloud & Infrastructure,Infrastructure Automation,Medium,OpenTofu,5,Awareness,no,none,
+1,Cloud & Infrastructure,Infrastructure Automation,Medium,Terragrunt,5,Practical,no,none,
+1,Cloud & Infrastructure,Infrastructure Automation,Medium,Atlantis,5,Practical,no,none,
+1,Cloud & Infrastructure,Infrastructure Automation,Medium,Renovate,5,Practical,no,none,
+1,Cloud & Infrastructure,"Databases, Storage & Messaging",Core,SQL,4,Practical,yes,dedicated,interview-prep/11-databases-storage-messaging.md#sql
+1,Cloud & Infrastructure,"Databases, Storage & Messaging",Core,MongoDB,4,Practical,no,dedicated,interview-prep/11-databases-storage-messaging.md#mongodb
+1,Cloud & Infrastructure,"Databases, Storage & Messaging",Core,Redis,4,Practical,no,dedicated,interview-prep/11-databases-storage-messaging.md#redis
+1,Cloud & Infrastructure,"Databases, Storage & Messaging",Core,MinIO,4,Practical,no,dedicated,interview-prep/11-databases-storage-messaging.md#minio
+1,Cloud & Infrastructure,"Databases, Storage & Messaging",Core,RabbitMQ,4,Practical,yes,dedicated,interview-prep/11-databases-storage-messaging.md#rabbitmq
+1,Cloud & Infrastructure,Networking & Web Servers,Core,NGINX,3,Practical,yes,dedicated,interview-prep/09-networking-and-web-servers.md#nginx
+1,Cloud & Infrastructure,Networking & Web Servers,Core,Apache HTTP Server,3,Practical,no,dedicated,interview-prep/09-networking-and-web-servers.md#apache-http-server
+1,Cloud & Infrastructure,Networking & Web Servers,Core,Cloudflare,3,Practical,no,dedicated,interview-prep/09-networking-and-web-servers.md#cloudflare
+1,Cloud & Infrastructure,Networking & Web Servers,Core,Amazon Route 53,3,Practical,no,dedicated,interview-prep/09-networking-and-web-servers.md#amazon-route-53
+1,Cloud & Infrastructure,Networking & Web Servers,Core,ALB,3,Practical,yes,mentioned,interview-prep/01-cloud-platforms.md
+1,Cloud & Infrastructure,Cloud-native Scaling,Medium,KEDA,6,Practical,yes,none,
+1,Cloud & Infrastructure,Cloud-native Scaling,Medium,Karpenter,6,Practical,no,mentioned,interview-prep/02-containers-and-orchestration.md
+1,Cloud & Infrastructure,Cloud-native Scaling,Medium,Vertical Pod Autoscaler,6,Practical,yes,mentioned,interview-prep/02-containers-and-orchestration.md
+1,Cloud & Infrastructure,Cloud-native Scaling,Medium,Cluster Autoscaler,6,Practical,yes,mentioned,interview-prep/02-containers-and-orchestration.md
+2,"Delivery, Platform & Observability",Platform Engineering,High,Crossplane,6,Practical,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,Backstage,6,Practical,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,OpenChoreo,6,Awareness,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,KubeVela,6,Awareness,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,Dapr,6,Awareness,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,Score,6,Awareness,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,Platform APIs,6,Practical,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,Golden paths,6,Practical,no,none,
+2,"Delivery, Platform & Observability",Platform Engineering,High,Developer self-service,6,Practical,no,none,
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Kyverno,7,Practical,no,none,
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Falco,7,Practical,no,none,
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Checkov,7,Practical,yes,mentioned,interview-prep/16-more-questions.md
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Kubescape,7,Practical,no,none,
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,External Secrets,7,Practical,no,mentioned,interview-prep/03-cicd-and-gitops.md
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Open Policy Agent (OPA),7,Practical,yes,mentioned,interview-prep/16-more-questions.md
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Policy as Code,7,Practical,no,none,
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,Admission control,7,Practical,yes,none,
+2,"Delivery, Platform & Observability",Kubernetes Security & Policy,High,cert-manager,7,Practical,no,none,
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Prometheus,9,Practical,yes,dedicated,interview-prep/08-monitoring-and-observability.md#prometheus
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Grafana,9,Practical,yes,dedicated,interview-prep/08-monitoring-and-observability.md#grafana
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Loki,9,Practical,no,dedicated,interview-prep/08-monitoring-and-observability.md#loki
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Alloy,9,Practical,no,dedicated,interview-prep/08-monitoring-and-observability.md#alloy
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Datadog,9,Practical,no,dedicated,interview-prep/08-monitoring-and-observability.md#datadog
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,New Relic,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,CloudWatch,9,Practical,yes,mentioned,interview-prep/16-more-questions.md
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,ELK Stack,9,Practical,yes,dedicated,interview-prep/08-monitoring-and-observability.md#elk-stack
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Nagios,9,Practical,no,dedicated,interview-prep/08-monitoring-and-observability.md#nagios
+2,"Delivery, Platform & Observability",Monitoring & Observability,Core,Netdata,9,Practical,no,dedicated,interview-prep/08-monitoring-and-observability.md#netdata
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,OpenTelemetry,9,Practical,yes,none,
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,OpenTelemetry Collector,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Tempo,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Jaeger,9,Practical,yes,none,
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Mimir,9,Practical,no,mentioned,interview-prep/08-monitoring-and-observability.md
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Alertmanager,9,Practical,no,mentioned,interview-prep/08-monitoring-and-observability.md
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Pyroscope,9,Awareness,no,none,
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Profiling,9,Awareness,no,none,
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,SLI/SLO practice,9,Practical,no,mentioned,interview-prep/18-devops-sre-cloud-concepts.md
+2,"Delivery, Platform & Observability",Advanced Observability & SRE,Core,Error budgets,9,Practical,no,mentioned,interview-prep/18-devops-sre-cloud-concepts.md
+2,"Delivery, Platform & Observability",Resilience & Testing,Core,LitmusChaos,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Resilience & Testing,Core,k6,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Resilience & Testing,Core,Velero,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Resilience & Testing,Core,Load testing,9,Practical,no,none,
+2,"Delivery, Platform & Observability",Resilience & Testing,Core,Backup and restore testing,9,Practical,no,none,
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,GitLab,6,Practical,no,dedicated,interview-prep/03-cicd-and-gitops.md#gitlab-cicd
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,Jenkins,6,Practical,no,dedicated,interview-prep/03-cicd-and-gitops.md#jenkins
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,TeamCity,6,Practical,no,dedicated,interview-prep/03-cicd-and-gitops.md#teamcity
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,Travis CI,6,Practical,no,none,
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,GitHub Actions,6,Practical,yes,dedicated,interview-prep/03-cicd-and-gitops.md#github-actions
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,Azure DevOps,6,Practical,no,dedicated,interview-prep/03-cicd-and-gitops.md#azure-devops
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,Argo CD,6,Deep,yes,dedicated,interview-prep/03-cicd-and-gitops.md#argo-cd
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,Flux CD,6,Deep,no,dedicated,interview-prep/03-cicd-and-gitops.md#flux-cd
+2,"Delivery, Platform & Observability",CI/CD & GitOps,Core,Argo Rollouts,6,Deep,no,none,
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,Gitleaks,7,Practical,no,dedicated,interview-prep/07-devsecops-and-security-testing.md#gitleaks
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,Semgrep,7,Practical,no,dedicated,interview-prep/07-devsecops-and-security-testing.md#semgrep
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,Hadolint,7,Practical,no,dedicated,interview-prep/07-devsecops-and-security-testing.md#hadolint
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,Trivy,7,Practical,yes,dedicated,interview-prep/07-devsecops-and-security-testing.md#trivy
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,TruffleHog,7,Practical,no,none,
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,Gauntlt,7,Practical,no,none,
+3,Security Testing & Hardening,DevSecOps & Security Testing,Core,DefectDojo,7,Practical,no,none,
+3,Security Testing & Hardening,Supply-chain Security,Core,Cosign,7,Practical,no,none,
+3,Security Testing & Hardening,Supply-chain Security,Core,Syft,7,Practical,no,none,
+3,Security Testing & Hardening,Supply-chain Security,Core,Grype,7,Practical,no,none,
+3,Security Testing & Hardening,Supply-chain Security,Core,SBOM,7,Practical,no,mentioned,interview-prep/07-devsecops-and-security-testing.md
+3,Security Testing & Hardening,Supply-chain Security,Core,SLSA provenance,7,Practical,no,none,
+3,Security Testing & Hardening,Supply-chain Security,Core,Image signing,7,Practical,no,mentioned,interview-prep/19-scenario-questions.md
+3,Security Testing & Hardening,Supply-chain Security,Core,Build attestations,7,Practical,no,none,
+3,Security Testing & Hardening,SAST (Static Code Analysis),Core,SpotBugs (Java),7,Practical,no,none,
+3,Security Testing & Hardening,SAST (Static Code Analysis),Core,Bandit (Python),7,Practical,no,none,
+3,Security Testing & Hardening,SAST (Static Code Analysis),Core,Brakeman (Ruby on Rails),7,Practical,no,none,
+3,Security Testing & Hardening,SAST (Static Code Analysis),Core,SonarQube,7,Practical,no,dedicated,interview-prep/07-devsecops-and-security-testing.md#sonarqube
+3,Security Testing & Hardening,Network Security,Core,Nmap,3,Practical,no,none,
+3,Security Testing & Hardening,Network Security,Core,Wireshark,3,Practical,yes,none,
+3,Security Testing & Hardening,Network Security,Core,WireGuard,3,Practical,no,none,
+3,Security Testing & Hardening,Secrets Management,Core,AWS Secrets Manager,7,Practical,no,dedicated,interview-prep/06-secrets-management.md#aws-secrets-manager
+3,Security Testing & Hardening,Secrets Management,Core,Azure Key Vault,7,Practical,no,dedicated,interview-prep/06-secrets-management.md#azure-key-vault
+3,Security Testing & Hardening,Secrets Management,Core,HashiCorp Vault,7,Practical,no,dedicated,interview-prep/06-secrets-management.md#hashicorp-vault
+3,Security Testing & Hardening,Secrets Management,Core,SOPS,7,Practical,no,mentioned,interview-prep/03-cicd-and-gitops.md
+3,Security Testing & Hardening,Dependency Scanning (SCA),Core,OWASP Dependency-Check,7,Practical,no,none,
+3,Security Testing & Hardening,Dependency Scanning (SCA),Core,Safety,7,Practical,no,none,
+3,Security Testing & Hardening,Dependency Scanning (SCA),Core,npm audit,7,Practical,no,none,
+3,Security Testing & Hardening,Dependency Scanning (SCA),Core,Snyk,7,Practical,no,none,
+3,Security Testing & Hardening,DAST & Pen Testing,Core,OWASP ZAP,7,Practical,no,dedicated,interview-prep/07-devsecops-and-security-testing.md#owasp-zap
+3,Security Testing & Hardening,DAST & Pen Testing,Core,Burp Suite,7,Practical,no,none,
+3,Security Testing & Hardening,DAST & Pen Testing,Core,sqlmap,7,Practical,no,none,
+3,Security Testing & Hardening,Compliance & Hardening,Core,InSpec,7,Practical,no,none,
+3,Security Testing & Hardening,Compliance & Hardening,Core,OpenSCAP,7,Practical,no,none,
+3,Security Testing & Hardening,Compliance & Hardening,Core,SELinux,7,Practical,no,none,
+3,Security Testing & Hardening,Compliance & Hardening,Core,AppArmor,7,Practical,no,none,
+4,"Development, Linux & AI",Version Control,Core,Git,5,Practical,yes,dedicated,interview-prep/15-version-control.md#git
+4,"Development, Linux & AI",Version Control,Core,GitHub,5,Practical,yes,dedicated,interview-prep/15-version-control.md#github
+4,"Development, Linux & AI",Version Control,Core,Bitbucket,5,Practical,no,dedicated,interview-prep/15-version-control.md#bitbucket
+4,"Development, Linux & AI",Languages & Frameworks,Core,Java,2,Practical,no,dedicated,interview-prep/12-programming-and-development.md#java
+4,"Development, Linux & AI",Languages & Frameworks,Core,JavaScript,2,Practical,no,dedicated,interview-prep/12-programming-and-development.md#javascript
+4,"Development, Linux & AI",Languages & Frameworks,Core,Node.js,2,Practical,yes,dedicated,interview-prep/12-programming-and-development.md#nodejs
+4,"Development, Linux & AI",Languages & Frameworks,Core,React,2,Practical,yes,dedicated,interview-prep/12-programming-and-development.md#react
+4,"Development, Linux & AI",Languages & Frameworks,Core,Angular,2,Practical,no,dedicated,interview-prep/12-programming-and-development.md#angular
+4,"Development, Linux & AI",Languages & Frameworks,Core,Spring Boot,2,Practical,no,dedicated,interview-prep/12-programming-and-development.md#spring-boot
+4,"Development, Linux & AI",Languages & Frameworks,Core,Laravel,2,Practical,no,dedicated,interview-prep/12-programming-and-development.md#laravel
+4,"Development, Linux & AI",Linux & Scripting,Core,Linux,1,Practical,yes,dedicated,interview-prep/17-linux-and-networking-fundamentals.md#linux
+4,"Development, Linux & AI",Linux & Scripting,Core,Bash,2,Practical,yes,dedicated,interview-prep/13-scripting-and-automation.md#bash
+4,"Development, Linux & AI",AI & Automation,Core,n8n,8,Practical,no,dedicated,interview-prep/13-scripting-and-automation.md#n8n
+4,"Development, Linux & AI",AI & Automation,Core,Azure AI Foundry,8,Practical,no,dedicated,interview-prep/14-cloud-ai-services.md#azure-ai-foundry
+4,"Development, Linux & AI",AI & Automation,Core,Azure OpenAI Service,8,Practical,no,dedicated,interview-prep/14-cloud-ai-services.md#azure-openai-service

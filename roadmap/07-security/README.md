@@ -97,3 +97,57 @@ Complete one of [The Big IAM Challenge](https://bigiamchallenge.com/), [EKS Clus
 5. Why are Kubernetes Secrets not secure by default?
 6. What does an admission controller do?
 7. Time-slicing vs MIG: which one gives you real isolation between tenants, and why?
+
+---
+
+## Skills wall: tools for this layer
+
+Tools from the [skills wall](../../skills-wall/README.md) that belong to this layer, 45 in all. *In this roadmap* means the tool is named in the README, a lab or the project docs, which is not always a dedicated step. Work through High priority first. The interview column links to the matching section of the [interview prep](../../interview-prep/README.md).
+
+| Tool | Wall category | Priority | Depth | In this roadmap | Interview Q&A |
+|---|---|---|---|---|---|
+| SPIFFE | Kubernetes Networking & Identity | High | Deep | Not yet | None |
+| SPIRE | Kubernetes Networking & Identity | High | Deep | Not yet | None |
+| Workload identity | Kubernetes Networking & Identity | High | Deep | Not yet | [Mentioned](../../interview-prep/02-containers-and-orchestration.md) |
+| Kyverno | Kubernetes Security & Policy | High | Practical | Not yet | None |
+| Falco | Kubernetes Security & Policy | High | Practical | Not yet | None |
+| Checkov | Kubernetes Security & Policy | High | Practical | Yes | [Mentioned](../../interview-prep/16-more-questions.md) |
+| Kubescape | Kubernetes Security & Policy | High | Practical | Not yet | None |
+| External Secrets | Kubernetes Security & Policy | High | Practical | Not yet | [Mentioned](../../interview-prep/03-cicd-and-gitops.md) |
+| Open Policy Agent (OPA) | Kubernetes Security & Policy | High | Practical | Yes | [Mentioned](../../interview-prep/16-more-questions.md) |
+| Policy as Code | Kubernetes Security & Policy | High | Practical | Not yet | None |
+| Admission control | Kubernetes Security & Policy | High | Practical | Yes | None |
+| cert-manager | Kubernetes Security & Policy | High | Practical | Not yet | None |
+| Gitleaks | DevSecOps & Security Testing | Core | Practical | Not yet | [Yes](../../interview-prep/07-devsecops-and-security-testing.md#gitleaks) |
+| Semgrep | DevSecOps & Security Testing | Core | Practical | Not yet | [Yes](../../interview-prep/07-devsecops-and-security-testing.md#semgrep) |
+| Hadolint | DevSecOps & Security Testing | Core | Practical | Not yet | [Yes](../../interview-prep/07-devsecops-and-security-testing.md#hadolint) |
+| Trivy | DevSecOps & Security Testing | Core | Practical | Yes | [Yes](../../interview-prep/07-devsecops-and-security-testing.md#trivy) |
+| TruffleHog | DevSecOps & Security Testing | Core | Practical | Not yet | None |
+| Gauntlt | DevSecOps & Security Testing | Core | Practical | Not yet | None |
+| DefectDojo | DevSecOps & Security Testing | Core | Practical | Not yet | None |
+| Cosign | Supply-chain Security | Core | Practical | Not yet | None |
+| Syft | Supply-chain Security | Core | Practical | Not yet | None |
+| Grype | Supply-chain Security | Core | Practical | Not yet | None |
+| SBOM | Supply-chain Security | Core | Practical | Not yet | [Mentioned](../../interview-prep/07-devsecops-and-security-testing.md) |
+| SLSA provenance | Supply-chain Security | Core | Practical | Not yet | None |
+| Image signing | Supply-chain Security | Core | Practical | Not yet | [Mentioned](../../interview-prep/19-scenario-questions.md) |
+| Build attestations | Supply-chain Security | Core | Practical | Not yet | None |
+| SpotBugs (Java) | SAST (Static Code Analysis) | Core | Practical | Not yet | None |
+| Bandit (Python) | SAST (Static Code Analysis) | Core | Practical | Not yet | None |
+| Brakeman (Ruby on Rails) | SAST (Static Code Analysis) | Core | Practical | Not yet | None |
+| SonarQube | SAST (Static Code Analysis) | Core | Practical | Not yet | [Yes](../../interview-prep/07-devsecops-and-security-testing.md#sonarqube) |
+| AWS Secrets Manager | Secrets Management | Core | Practical | Not yet | [Yes](../../interview-prep/06-secrets-management.md#aws-secrets-manager) |
+| Azure Key Vault | Secrets Management | Core | Practical | Not yet | [Yes](../../interview-prep/06-secrets-management.md#azure-key-vault) |
+| HashiCorp Vault | Secrets Management | Core | Practical | Not yet | [Yes](../../interview-prep/06-secrets-management.md#hashicorp-vault) |
+| SOPS | Secrets Management | Core | Practical | Not yet | [Mentioned](../../interview-prep/03-cicd-and-gitops.md) |
+| OWASP Dependency-Check | Dependency Scanning (SCA) | Core | Practical | Not yet | None |
+| Safety | Dependency Scanning (SCA) | Core | Practical | Not yet | None |
+| npm audit | Dependency Scanning (SCA) | Core | Practical | Not yet | None |
+| Snyk | Dependency Scanning (SCA) | Core | Practical | Not yet | None |
+| OWASP ZAP | DAST & Pen Testing | Core | Practical | Not yet | [Yes](../../interview-prep/07-devsecops-and-security-testing.md#owasp-zap) |
+| Burp Suite | DAST & Pen Testing | Core | Practical | Not yet | None |
+| sqlmap | DAST & Pen Testing | Core | Practical | Not yet | None |
+| InSpec | Compliance & Hardening | Core | Practical | Not yet | None |
+| OpenSCAP | Compliance & Hardening | Core | Practical | Not yet | None |
+| SELinux | Compliance & Hardening | Core | Practical | Not yet | None |
+| AppArmor | Compliance & Hardening | Core | Practical | Not yet | None |

@@ -38,7 +38,7 @@ No GPU is needed. Layers 1 through 7 run on a normal laptop, and Layer 8 serves 
 | Already working in DevOps, focusing on the AI rows | Roughly 2 to 3 months |
 | Cost | Free resources throughout. Cloud work fits in free tiers if you destroy resources after each session |
 
-These are estimates. The [checklist](PROGRESS.md) matters more than the calendar.
+These are estimates. The [checklist](PROGRESS.md) matters more than the calendar. The estimates cover the nine layers. The [skills wall](skills-wall/README.md) adds tool-level breadth on top and is not included in them.
 
 ---
 
@@ -333,11 +333,30 @@ The repository includes intentional issues. Finding and fixing them is part of t
 
 ---
 
+## Skills wall and tool coverage
+
+[`skills-wall/`](skills-wall/) turns the Skills Wall 2027 (pages 1 to 4 of 5 so far) into a tool-by-tool plan. Each of its 186 entries is mapped to a layer of this roadmap, tagged High, Medium or Core, given a suggested depth (deep, practical or awareness), and checked against both this roadmap and the interview prep.
+
+| | |
+|---|---|
+| [skills-wall/README.md](skills-wall/README.md) | The legend, the order of attack and a coverage summary |
+| [skills-wall/CHECKLIST.md](skills-wall/CHECKLIST.md) | Every tool as a checkbox, High priority first |
+| [skills-wall/skills-wall.md](skills-wall/skills-wall.md) | The full matrix, also as a [CSV](skills-wall/skills-wall.csv) |
+| [skills-wall/coverage-gaps.md](skills-wall/coverage-gaps.md) | Tools the roadmap and interview prep do not cover yet |
+
+Each [lab folder](roadmap/) ends with a **Skills wall: tools for this layer** table.
+
+## Interview prep
+
+[`interview-prep/`](interview-prep/) holds 491 interview questions with short answers, one file per topic: cloud, containers, CI/CD, infrastructure as code, security, monitoring, networking, databases, languages, Linux, SRE concepts and scenarios. Each file names the roadmap layer it belongs to. Use it after the matching layer, not before. The [original PDF](interview-prep/DevOps_Interview_Q_A_Tool_by_Tool.pdf) is included.
+
 ## Tracking your progress
 
 **A checklist file.** Fork the repository and tick the boxes in [PROGRESS.md](PROGRESS.md). Your commit history becomes the record.
 
 **A GitHub issue.** In your fork, open a new issue from the **Roadmap progress** template. GitHub stores checkbox state on your account, so it works across devices and keeps a dated history of when you finished each layer.
+
+Both also track the skills wall categories, the four target certifications and the interview prep sections. The per-tool list is in [skills-wall/CHECKLIST.md](skills-wall/CHECKLIST.md).
 
 ## Decision points
 
