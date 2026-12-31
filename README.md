@@ -1,5 +1,7 @@
 # DevOps and AI Infrastructure Roadmap 2027
 
+**New here? Start with the visual roadmap:** open [`roadmap.html`](roadmap.html) in a browser (download or clone the repo first; GitHub shows only its source).
+
 A layer-by-layer study plan for engineers who want to work in DevOps now and move into AI infrastructure next.
 
 Nine layers, from how an operating system runs a process to how a GPU cluster serves a model. Each layer pairs the fundamentals that have not changed with the part that AI workloads added on top, and each one ends in something you build and can explain.
