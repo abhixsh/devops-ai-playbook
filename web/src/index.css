@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-muted: var(--mute);
+  --color-border: var(--line);
+  --color-ring: var(--acc);
+  --color-accent: var(--acc);
+}
+:root { --bg: #ffffff; --fg: #0f172a; --mute: #64748b; --line: #e2e8f0; --acc: #6d5cf0; }
+.dark { --bg: #0b0f1a; --fg: #e5e9f5; --mute: #94a0b8; --line: #222b40; --acc: #9e8bff; color-scheme: dark; }
+
+body { @apply bg-background text-foreground antialiased; }
+.doc { @apply prose prose-slate dark:prose-invert max-w-none prose-a:text-accent prose-headings:scroll-mt-20 break-words; }
+.doc pre { @apply relative; }
+.doc pre.mermaid { @apply bg-transparent text-foreground flex justify-center; }
+.doc .t { @apply overflow-x-auto; }
+.doc .cards, .doc .stack { @apply grid gap-3; }
+.doc .card, .doc .layer { @apply block rounded-xl border border-border p-4 no-underline; }
+.doc .card span { @apply block text-sm text-muted; }
+.doc li:has(> input[type="checkbox"]), .doc li:has(> label > input) { @apply list-none; }
+.doc input[type="checkbox"], .check { @apply mr-2 size-4 accent-accent align-[-3px]; }
+.rich a { @apply text-accent underline underline-offset-2; }
+.rich small { @apply block text-muted; }
+.rich ul:not([class]) { @apply list-disc pl-5 space-y-1; }

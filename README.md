@@ -2,6 +2,8 @@
 
 **New here?** Open `index.html` in a browser and choose **Learning path: start here**.
 
+**Web app:** <https://abhixsh.github.io/devops-ai-playbook/> (React, Tailwind and Magic UI, built from `index.html`). Source is in [`web/`](web/): `cd web && npm install && npm run dev`.
+
 A layer-by-layer study plan for engineers who want to work in DevOps now and move into AI infrastructure next.
 
 Nine layers, from how an operating system runs a process to how a GPU cluster serves a model. Each layer pairs the fundamentals that have not changed with the part that AI workloads added on top, and each one ends in something you build and can explain.
