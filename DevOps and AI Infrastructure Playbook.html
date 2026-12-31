@@ -1038,6 +1038,19 @@ button{font:inherit;font-size:13px;cursor:pointer;background:var(--card);color:v
 <li><input type="checkbox"> Lab 1 and self-check</li>
 <li><input type="checkbox"> Deliverable: explain what happens between launching an application and it running on a CPU core</li>
 </ul>
+<h4 id="progress--topics-linux">Topics: Linux</h4>
+<ul>
+<li><input type="checkbox"> File system and permissions</li>
+<li><input type="checkbox"> Processes and signals</li>
+<li><input type="checkbox"> systemd and services</li>
+<li><input type="checkbox"> journalctl and logs</li>
+<li><input type="checkbox"> SSH, keys and config</li>
+<li><input type="checkbox"> Users, groups and sudo</li>
+<li><input type="checkbox"> Cron and timers</li>
+<li><input type="checkbox"> Disk, mounts and inodes</li>
+<li><input type="checkbox"> Networking tools</li>
+<li><input type="checkbox"> Package managers</li>
+</ul>
 <h3 id="progress--layer-2-programming-languages">Layer 2: Programming languages</h3>
 <ul>
 <li><input type="checkbox"> 2.1 Python virtual environments and packages</li>
@@ -1051,6 +1064,19 @@ button{font:inherit;font-size:13px;cursor:pointer;background:var(--card);color:v
 <li><input type="checkbox"> 2.9 Languages by role (optional)</li>
 <li><input type="checkbox"> Lab 2 and self-check</li>
 <li><input type="checkbox"> Deliverable: a scheduled script and a written comparison with the agent's version</li>
+</ul>
+<h4 id="progress--topics-scripting">Topics: Scripting</h4>
+<ul>
+<li><input type="checkbox"> Bash quoting and pipes</li>
+<li><input type="checkbox"> grep, sed and awk</li>
+<li><input type="checkbox"> Exit codes and set -e</li>
+<li><input type="checkbox"> Traps and cleanup</li>
+<li><input type="checkbox"> Python for automation</li>
+<li><input type="checkbox"> Boto3 and cloud SDKs</li>
+<li><input type="checkbox"> Working with JSON and jq</li>
+<li><input type="checkbox"> API calls and retries</li>
+<li><input type="checkbox"> Writing a CLI</li>
+<li><input type="checkbox"> Make it idempotent</li>
 </ul>
 <h3 id="progress--layer-3-networking-and-the-gpu-networking-stack">Layer 3: Networking and the GPU networking stack</h3>
 <ul>
@@ -1087,6 +1113,71 @@ button{font:inherit;font-size:13px;cursor:pointer;background:var(--card);color:v
 <li><input type="checkbox"> Lab 5 and self-check</li>
 <li><input type="checkbox"> Deliverable: drift created by hand and caught by <code>terraform plan</code></li>
 </ul>
+<h4 id="progress--topics-terraform">Topics: Terraform</h4>
+<ul>
+<li><input type="checkbox"> Providers and resources</li>
+<li><input type="checkbox"> State and remote backend</li>
+<li><input type="checkbox"> State locking</li>
+<li><input type="checkbox"> Modules and reuse</li>
+<li><input type="checkbox"> Variables and outputs</li>
+<li><input type="checkbox"> Plan before apply</li>
+<li><input type="checkbox"> Workspaces per environment</li>
+<li><input type="checkbox"> Drift detection</li>
+<li><input type="checkbox"> Importing real resources</li>
+<li><input type="checkbox"> Tagging and cost</li>
+</ul>
+<h4 id="progress--topics-ansible">Topics: Ansible</h4>
+<ul>
+<li><input type="checkbox"> Inventory and groups</li>
+<li><input type="checkbox"> Playbooks and tasks</li>
+<li><input type="checkbox"> Roles and structure</li>
+<li><input type="checkbox"> Variables and facts</li>
+<li><input type="checkbox"> Templates with Jinja2</li>
+<li><input type="checkbox"> Handlers and notify</li>
+<li><input type="checkbox"> Idempotency</li>
+<li><input type="checkbox"> Ansible Vault</li>
+<li><input type="checkbox"> Dynamic inventory</li>
+<li><input type="checkbox"> Tags and limits</li>
+</ul>
+<h4 id="progress--topics-aws">Topics: AWS</h4>
+<ul>
+<li><input type="checkbox"> IAM roles and policies</li>
+<li><input type="checkbox"> VPC, subnets, routing</li>
+<li><input type="checkbox"> EC2 and autoscaling</li>
+<li><input type="checkbox"> S3 and lifecycle rules</li>
+<li><input type="checkbox"> RDS and backups</li>
+<li><input type="checkbox"> EKS and ECS</li>
+<li><input type="checkbox"> Lambda and API Gateway</li>
+<li><input type="checkbox"> CloudWatch and alarms</li>
+<li><input type="checkbox"> Route 53 and ACM</li>
+<li><input type="checkbox"> Cost Explorer and budgets</li>
+</ul>
+<h4 id="progress--topics-azure">Topics: Azure</h4>
+<ul>
+<li><input type="checkbox"> Entra ID and RBAC</li>
+<li><input type="checkbox"> Resource groups</li>
+<li><input type="checkbox"> VNets and NSGs</li>
+<li><input type="checkbox"> Virtual Machines and VMSS</li>
+<li><input type="checkbox"> Blob Storage</li>
+<li><input type="checkbox"> Azure SQL and Cosmos DB</li>
+<li><input type="checkbox"> AKS</li>
+<li><input type="checkbox"> Functions and App Service</li>
+<li><input type="checkbox"> Monitor and Log Analytics</li>
+<li><input type="checkbox"> Cost management</li>
+</ul>
+<h4 id="progress--topics-google-cloud">Topics: Google Cloud</h4>
+<ul>
+<li><input type="checkbox"> IAM and service accounts</li>
+<li><input type="checkbox"> Projects and folders</li>
+<li><input type="checkbox"> VPC and firewall rules</li>
+<li><input type="checkbox"> Compute Engine</li>
+<li><input type="checkbox"> Cloud Storage</li>
+<li><input type="checkbox"> Cloud SQL and Spanner</li>
+<li><input type="checkbox"> GKE and Autopilot</li>
+<li><input type="checkbox"> Cloud Run and Functions</li>
+<li><input type="checkbox"> Cloud Logging and Monitoring</li>
+<li><input type="checkbox"> BigQuery</li>
+</ul>
 <h3 id="progress--layer-6-containers-kubernetes-slurm-and-cicd">Layer 6: Containers, Kubernetes, Slurm and CI/CD</h3>
 <ul>
 <li><input type="checkbox"> 6.1 Docker crash course</li>
@@ -1100,6 +1191,58 @@ button{font:inherit;font-size:13px;cursor:pointer;background:var(--card);color:v
 <li><input type="checkbox"> Lab 6 and self-check</li>
 <li><input type="checkbox"> Deliverable: an image built, scanned and pushed by CI, running on kind</li>
 </ul>
+<h4 id="progress--topics-docker">Topics: Docker</h4>
+<ul>
+<li><input type="checkbox"> Images vs containers</li>
+<li><input type="checkbox"> Writing a Dockerfile</li>
+<li><input type="checkbox"> Layer caching</li>
+<li><input type="checkbox"> Multi-stage builds</li>
+<li><input type="checkbox"> Volumes and bind mounts</li>
+<li><input type="checkbox"> Networks and ports</li>
+<li><input type="checkbox"> Docker Compose</li>
+<li><input type="checkbox"> Image size and slimming</li>
+<li><input type="checkbox"> Non-root containers</li>
+<li><input type="checkbox"> Registries and tags</li>
+</ul>
+<h4 id="progress--topics-kubernetes">Topics: Kubernetes</h4>
+<ul>
+<li><input type="checkbox"> Pods and Deployments</li>
+<li><input type="checkbox"> Services and Endpoints</li>
+<li><input type="checkbox"> ConfigMaps and Secrets</li>
+<li><input type="checkbox"> Ingress and TLS</li>
+<li><input type="checkbox"> Requests and limits</li>
+<li><input type="checkbox"> Liveness and readiness</li>
+<li><input type="checkbox"> Rolling update and rollback</li>
+<li><input type="checkbox"> HPA and autoscaling</li>
+<li><input type="checkbox"> StatefulSets and PVCs</li>
+<li><input type="checkbox"> kubectl debug and events</li>
+</ul>
+<h4 id="progress--topics-openshift">Topics: OpenShift</h4>
+<ul>
+<li><input type="checkbox"> Projects vs namespaces</li>
+<li><input type="checkbox"> Routes vs Ingress</li>
+<li><input type="checkbox"> BuildConfig and S2I</li>
+<li><input type="checkbox"> ImageStreams</li>
+<li><input type="checkbox"> DeploymentConfig</li>
+<li><input type="checkbox"> Operators and OLM</li>
+<li><input type="checkbox"> SCC and security context</li>
+<li><input type="checkbox"> oc CLI essentials</li>
+<li><input type="checkbox"> Templates and Helm</li>
+<li><input type="checkbox"> Integrated registry</li>
+</ul>
+<h4 id="progress--topics-cicd">Topics: CI/CD</h4>
+<ul>
+<li><input type="checkbox"> Pipeline as code</li>
+<li><input type="checkbox"> Build once, promote many</li>
+<li><input type="checkbox"> Caching the build</li>
+<li><input type="checkbox"> Test gates that block</li>
+<li><input type="checkbox"> Artifacts and versioning</li>
+<li><input type="checkbox"> Environments and approvals</li>
+<li><input type="checkbox"> Secrets in the pipeline</li>
+<li><input type="checkbox"> GitOps with Argo CD</li>
+<li><input type="checkbox"> Blue-green and canary</li>
+<li><input type="checkbox"> Automatic rollback</li>
+</ul>
 <h3 id="progress--layer-7-security">Layer 7: Security</h3>
 <ul>
 <li><input type="checkbox"> 7.1 CS50 Cybersecurity</li>
@@ -1109,6 +1252,19 @@ button{font:inherit;font-size:13px;cursor:pointer;background:var(--card);color:v
 <li><input type="checkbox"> 7.5 GPU time-slicing and MIG</li>
 <li><input type="checkbox"> Lab 7 and self-check</li>
 <li><input type="checkbox"> Deliverable: a non-root pod behind a network policy, from a scanned image</li>
+</ul>
+<h4 id="progress--topics-security-devsecops">Topics: Security (DevSecOps)</h4>
+<ul>
+<li><input type="checkbox"> Secrets management</li>
+<li><input type="checkbox"> Vault and sealed secrets</li>
+<li><input type="checkbox"> SAST and dependency scan</li>
+<li><input type="checkbox"> Container image scanning</li>
+<li><input type="checkbox"> IAM and least privilege</li>
+<li><input type="checkbox"> Network policies</li>
+<li><input type="checkbox"> TLS everywhere</li>
+<li><input type="checkbox"> Signed images and SBOM</li>
+<li><input type="checkbox"> Audit logging</li>
+<li><input type="checkbox"> Compliance as code</li>
 </ul>
 <h3 id="progress--layer-8-ai-infrastructure-and-inference">Layer 8: AI infrastructure and inference</h3>
 <ul>
@@ -1131,6 +1287,32 @@ button{font:inherit;font-size:13px;cursor:pointer;background:var(--card);color:v
 <li><input type="checkbox"> 9.6 Monitoring stage of the DevOps and AIOps project</li>
 <li><input type="checkbox"> Lab 9 and self-check</li>
 <li><input type="checkbox"> Deliverable: your own dashboard, and TTFT vs inter-token latency explained</li>
+</ul>
+<h4 id="progress--topics-monitoring--logging">Topics: Monitoring &amp; Logging</h4>
+<ul>
+<li><input type="checkbox"> Metrics, logs and traces</li>
+<li><input type="checkbox"> Prometheus and PromQL</li>
+<li><input type="checkbox"> Exporters and scraping</li>
+<li><input type="checkbox"> Grafana dashboards</li>
+<li><input type="checkbox"> Alertmanager rules</li>
+<li><input type="checkbox"> Structured logging</li>
+<li><input type="checkbox"> ELK and Loki</li>
+<li><input type="checkbox"> Log retention and cost</li>
+<li><input type="checkbox"> Distributed tracing</li>
+<li><input type="checkbox"> Golden signals</li>
+</ul>
+<h4 id="progress--topics-sre">Topics: SRE</h4>
+<ul>
+<li><input type="checkbox"> SLI, SLO and SLA</li>
+<li><input type="checkbox"> Error budgets</li>
+<li><input type="checkbox"> Alerts that matter</li>
+<li><input type="checkbox"> On-call and escalation</li>
+<li><input type="checkbox"> Incident command</li>
+<li><input type="checkbox"> Blameless postmortems</li>
+<li><input type="checkbox"> Runbooks</li>
+<li><input type="checkbox"> Chaos engineering</li>
+<li><input type="checkbox"> Capacity planning</li>
+<li><input type="checkbox"> Toil reduction</li>
 </ul>
 <h3 id="progress--habits-to-keep">Habits to keep</h3>
 <ul>
@@ -9770,6 +9952,19 @@ pip install uv
 <li><input type="checkbox"> Lab 1 and self-check</li>
 <li><input type="checkbox"> Deliverable: explain what happens between launching an application and it running on a CPU core</li>
 </ul>
+<h4 id="github-issue-template-progress--topics-linux">Topics: Linux</h4>
+<ul>
+<li><input type="checkbox"> File system and permissions</li>
+<li><input type="checkbox"> Processes and signals</li>
+<li><input type="checkbox"> systemd and services</li>
+<li><input type="checkbox"> journalctl and logs</li>
+<li><input type="checkbox"> SSH, keys and config</li>
+<li><input type="checkbox"> Users, groups and sudo</li>
+<li><input type="checkbox"> Cron and timers</li>
+<li><input type="checkbox"> Disk, mounts and inodes</li>
+<li><input type="checkbox"> Networking tools</li>
+<li><input type="checkbox"> Package managers</li>
+</ul>
 <h3 id="github-issue-template-progress--layer-2-programming-languages">Layer 2: Programming languages</h3>
 <ul>
 <li><input type="checkbox"> 2.1 Python virtual environments and packages</li>
@@ -9783,6 +9978,19 @@ pip install uv
 <li><input type="checkbox"> 2.9 Languages by role (optional)</li>
 <li><input type="checkbox"> Lab 2 and self-check</li>
 <li><input type="checkbox"> Deliverable: a scheduled script and a written comparison with the agent's version</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-scripting">Topics: Scripting</h4>
+<ul>
+<li><input type="checkbox"> Bash quoting and pipes</li>
+<li><input type="checkbox"> grep, sed and awk</li>
+<li><input type="checkbox"> Exit codes and set -e</li>
+<li><input type="checkbox"> Traps and cleanup</li>
+<li><input type="checkbox"> Python for automation</li>
+<li><input type="checkbox"> Boto3 and cloud SDKs</li>
+<li><input type="checkbox"> Working with JSON and jq</li>
+<li><input type="checkbox"> API calls and retries</li>
+<li><input type="checkbox"> Writing a CLI</li>
+<li><input type="checkbox"> Make it idempotent</li>
 </ul>
 <h3 id="github-issue-template-progress--layer-3-networking-and-the-gpu-networking-stack">Layer 3: Networking and the GPU networking stack</h3>
 <ul>
@@ -9819,6 +10027,71 @@ pip install uv
 <li><input type="checkbox"> Lab 5 and self-check</li>
 <li><input type="checkbox"> Deliverable: drift created by hand and caught by <code>terraform plan</code></li>
 </ul>
+<h4 id="github-issue-template-progress--topics-terraform">Topics: Terraform</h4>
+<ul>
+<li><input type="checkbox"> Providers and resources</li>
+<li><input type="checkbox"> State and remote backend</li>
+<li><input type="checkbox"> State locking</li>
+<li><input type="checkbox"> Modules and reuse</li>
+<li><input type="checkbox"> Variables and outputs</li>
+<li><input type="checkbox"> Plan before apply</li>
+<li><input type="checkbox"> Workspaces per environment</li>
+<li><input type="checkbox"> Drift detection</li>
+<li><input type="checkbox"> Importing real resources</li>
+<li><input type="checkbox"> Tagging and cost</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-ansible">Topics: Ansible</h4>
+<ul>
+<li><input type="checkbox"> Inventory and groups</li>
+<li><input type="checkbox"> Playbooks and tasks</li>
+<li><input type="checkbox"> Roles and structure</li>
+<li><input type="checkbox"> Variables and facts</li>
+<li><input type="checkbox"> Templates with Jinja2</li>
+<li><input type="checkbox"> Handlers and notify</li>
+<li><input type="checkbox"> Idempotency</li>
+<li><input type="checkbox"> Ansible Vault</li>
+<li><input type="checkbox"> Dynamic inventory</li>
+<li><input type="checkbox"> Tags and limits</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-aws">Topics: AWS</h4>
+<ul>
+<li><input type="checkbox"> IAM roles and policies</li>
+<li><input type="checkbox"> VPC, subnets, routing</li>
+<li><input type="checkbox"> EC2 and autoscaling</li>
+<li><input type="checkbox"> S3 and lifecycle rules</li>
+<li><input type="checkbox"> RDS and backups</li>
+<li><input type="checkbox"> EKS and ECS</li>
+<li><input type="checkbox"> Lambda and API Gateway</li>
+<li><input type="checkbox"> CloudWatch and alarms</li>
+<li><input type="checkbox"> Route 53 and ACM</li>
+<li><input type="checkbox"> Cost Explorer and budgets</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-azure">Topics: Azure</h4>
+<ul>
+<li><input type="checkbox"> Entra ID and RBAC</li>
+<li><input type="checkbox"> Resource groups</li>
+<li><input type="checkbox"> VNets and NSGs</li>
+<li><input type="checkbox"> Virtual Machines and VMSS</li>
+<li><input type="checkbox"> Blob Storage</li>
+<li><input type="checkbox"> Azure SQL and Cosmos DB</li>
+<li><input type="checkbox"> AKS</li>
+<li><input type="checkbox"> Functions and App Service</li>
+<li><input type="checkbox"> Monitor and Log Analytics</li>
+<li><input type="checkbox"> Cost management</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-google-cloud">Topics: Google Cloud</h4>
+<ul>
+<li><input type="checkbox"> IAM and service accounts</li>
+<li><input type="checkbox"> Projects and folders</li>
+<li><input type="checkbox"> VPC and firewall rules</li>
+<li><input type="checkbox"> Compute Engine</li>
+<li><input type="checkbox"> Cloud Storage</li>
+<li><input type="checkbox"> Cloud SQL and Spanner</li>
+<li><input type="checkbox"> GKE and Autopilot</li>
+<li><input type="checkbox"> Cloud Run and Functions</li>
+<li><input type="checkbox"> Cloud Logging and Monitoring</li>
+<li><input type="checkbox"> BigQuery</li>
+</ul>
 <h3 id="github-issue-template-progress--layer-6-containers-kubernetes-slurm-and-cicd">Layer 6: Containers, Kubernetes, Slurm and CI/CD</h3>
 <ul>
 <li><input type="checkbox"> 6.1 Docker crash course</li>
@@ -9832,6 +10105,58 @@ pip install uv
 <li><input type="checkbox"> Lab 6 and self-check</li>
 <li><input type="checkbox"> Deliverable: an image built, scanned and pushed by CI, running on kind</li>
 </ul>
+<h4 id="github-issue-template-progress--topics-docker">Topics: Docker</h4>
+<ul>
+<li><input type="checkbox"> Images vs containers</li>
+<li><input type="checkbox"> Writing a Dockerfile</li>
+<li><input type="checkbox"> Layer caching</li>
+<li><input type="checkbox"> Multi-stage builds</li>
+<li><input type="checkbox"> Volumes and bind mounts</li>
+<li><input type="checkbox"> Networks and ports</li>
+<li><input type="checkbox"> Docker Compose</li>
+<li><input type="checkbox"> Image size and slimming</li>
+<li><input type="checkbox"> Non-root containers</li>
+<li><input type="checkbox"> Registries and tags</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-kubernetes">Topics: Kubernetes</h4>
+<ul>
+<li><input type="checkbox"> Pods and Deployments</li>
+<li><input type="checkbox"> Services and Endpoints</li>
+<li><input type="checkbox"> ConfigMaps and Secrets</li>
+<li><input type="checkbox"> Ingress and TLS</li>
+<li><input type="checkbox"> Requests and limits</li>
+<li><input type="checkbox"> Liveness and readiness</li>
+<li><input type="checkbox"> Rolling update and rollback</li>
+<li><input type="checkbox"> HPA and autoscaling</li>
+<li><input type="checkbox"> StatefulSets and PVCs</li>
+<li><input type="checkbox"> kubectl debug and events</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-openshift">Topics: OpenShift</h4>
+<ul>
+<li><input type="checkbox"> Projects vs namespaces</li>
+<li><input type="checkbox"> Routes vs Ingress</li>
+<li><input type="checkbox"> BuildConfig and S2I</li>
+<li><input type="checkbox"> ImageStreams</li>
+<li><input type="checkbox"> DeploymentConfig</li>
+<li><input type="checkbox"> Operators and OLM</li>
+<li><input type="checkbox"> SCC and security context</li>
+<li><input type="checkbox"> oc CLI essentials</li>
+<li><input type="checkbox"> Templates and Helm</li>
+<li><input type="checkbox"> Integrated registry</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-cicd">Topics: CI/CD</h4>
+<ul>
+<li><input type="checkbox"> Pipeline as code</li>
+<li><input type="checkbox"> Build once, promote many</li>
+<li><input type="checkbox"> Caching the build</li>
+<li><input type="checkbox"> Test gates that block</li>
+<li><input type="checkbox"> Artifacts and versioning</li>
+<li><input type="checkbox"> Environments and approvals</li>
+<li><input type="checkbox"> Secrets in the pipeline</li>
+<li><input type="checkbox"> GitOps with Argo CD</li>
+<li><input type="checkbox"> Blue-green and canary</li>
+<li><input type="checkbox"> Automatic rollback</li>
+</ul>
 <h3 id="github-issue-template-progress--layer-7-security">Layer 7: Security</h3>
 <ul>
 <li><input type="checkbox"> 7.1 CS50 Cybersecurity</li>
@@ -9841,6 +10166,19 @@ pip install uv
 <li><input type="checkbox"> 7.5 GPU time-slicing and MIG</li>
 <li><input type="checkbox"> Lab 7 and self-check</li>
 <li><input type="checkbox"> Deliverable: a non-root pod behind a network policy, from a scanned image</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-security-devsecops">Topics: Security (DevSecOps)</h4>
+<ul>
+<li><input type="checkbox"> Secrets management</li>
+<li><input type="checkbox"> Vault and sealed secrets</li>
+<li><input type="checkbox"> SAST and dependency scan</li>
+<li><input type="checkbox"> Container image scanning</li>
+<li><input type="checkbox"> IAM and least privilege</li>
+<li><input type="checkbox"> Network policies</li>
+<li><input type="checkbox"> TLS everywhere</li>
+<li><input type="checkbox"> Signed images and SBOM</li>
+<li><input type="checkbox"> Audit logging</li>
+<li><input type="checkbox"> Compliance as code</li>
 </ul>
 <h3 id="github-issue-template-progress--layer-8-ai-infrastructure-and-inference">Layer 8: AI infrastructure and inference</h3>
 <ul>
@@ -9863,6 +10201,32 @@ pip install uv
 <li><input type="checkbox"> 9.6 Monitoring stage of the DevOps and AIOps project</li>
 <li><input type="checkbox"> Lab 9 and self-check</li>
 <li><input type="checkbox"> Deliverable: your own dashboard, and TTFT vs inter-token latency explained</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-monitoring--logging">Topics: Monitoring &amp; Logging</h4>
+<ul>
+<li><input type="checkbox"> Metrics, logs and traces</li>
+<li><input type="checkbox"> Prometheus and PromQL</li>
+<li><input type="checkbox"> Exporters and scraping</li>
+<li><input type="checkbox"> Grafana dashboards</li>
+<li><input type="checkbox"> Alertmanager rules</li>
+<li><input type="checkbox"> Structured logging</li>
+<li><input type="checkbox"> ELK and Loki</li>
+<li><input type="checkbox"> Log retention and cost</li>
+<li><input type="checkbox"> Distributed tracing</li>
+<li><input type="checkbox"> Golden signals</li>
+</ul>
+<h4 id="github-issue-template-progress--topics-sre">Topics: SRE</h4>
+<ul>
+<li><input type="checkbox"> SLI, SLO and SLA</li>
+<li><input type="checkbox"> Error budgets</li>
+<li><input type="checkbox"> Alerts that matter</li>
+<li><input type="checkbox"> On-call and escalation</li>
+<li><input type="checkbox"> Incident command</li>
+<li><input type="checkbox"> Blameless postmortems</li>
+<li><input type="checkbox"> Runbooks</li>
+<li><input type="checkbox"> Chaos engineering</li>
+<li><input type="checkbox"> Capacity planning</li>
+<li><input type="checkbox"> Toil reduction</li>
 </ul>
 <h3 id="github-issue-template-progress--habits-to-keep">Habits to keep</h3>
 <ul>

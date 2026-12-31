@@ -22,6 +22,18 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] Lab 1 and self-check
 - [ ] Deliverable: explain what happens between launching an application and it running on a CPU core
 
+#### Topics: Linux
+- [ ] File system and permissions
+- [ ] Processes and signals
+- [ ] systemd and services
+- [ ] journalctl and logs
+- [ ] SSH, keys and config
+- [ ] Users, groups and sudo
+- [ ] Cron and timers
+- [ ] Disk, mounts and inodes
+- [ ] Networking tools
+- [ ] Package managers
+
 ### Layer 2: Programming languages
 - [ ] 2.1 Python virtual environments and packages
 - [ ] 2.2 Automate the Boring Stuff
@@ -34,6 +46,18 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] 2.9 Languages by role (optional)
 - [ ] Lab 2 and self-check
 - [ ] Deliverable: a scheduled script and a written comparison with the agent's version
+
+#### Topics: Scripting
+- [ ] Bash quoting and pipes
+- [ ] grep, sed and awk
+- [ ] Exit codes and set -e
+- [ ] Traps and cleanup
+- [ ] Python for automation
+- [ ] Boto3 and cloud SDKs
+- [ ] Working with JSON and jq
+- [ ] API calls and retries
+- [ ] Writing a CLI
+- [ ] Make it idempotent
 
 ### Layer 3: Networking and the GPU networking stack
 - [ ] 3.1 Networking crash course
@@ -67,6 +91,66 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] Lab 5 and self-check
 - [ ] Deliverable: drift created by hand and caught by `terraform plan`
 
+#### Topics: Terraform
+- [ ] Providers and resources
+- [ ] State and remote backend
+- [ ] State locking
+- [ ] Modules and reuse
+- [ ] Variables and outputs
+- [ ] Plan before apply
+- [ ] Workspaces per environment
+- [ ] Drift detection
+- [ ] Importing real resources
+- [ ] Tagging and cost
+
+#### Topics: Ansible
+- [ ] Inventory and groups
+- [ ] Playbooks and tasks
+- [ ] Roles and structure
+- [ ] Variables and facts
+- [ ] Templates with Jinja2
+- [ ] Handlers and notify
+- [ ] Idempotency
+- [ ] Ansible Vault
+- [ ] Dynamic inventory
+- [ ] Tags and limits
+
+#### Topics: AWS
+- [ ] IAM roles and policies
+- [ ] VPC, subnets, routing
+- [ ] EC2 and autoscaling
+- [ ] S3 and lifecycle rules
+- [ ] RDS and backups
+- [ ] EKS and ECS
+- [ ] Lambda and API Gateway
+- [ ] CloudWatch and alarms
+- [ ] Route 53 and ACM
+- [ ] Cost Explorer and budgets
+
+#### Topics: Azure
+- [ ] Entra ID and RBAC
+- [ ] Resource groups
+- [ ] VNets and NSGs
+- [ ] Virtual Machines and VMSS
+- [ ] Blob Storage
+- [ ] Azure SQL and Cosmos DB
+- [ ] AKS
+- [ ] Functions and App Service
+- [ ] Monitor and Log Analytics
+- [ ] Cost management
+
+#### Topics: Google Cloud
+- [ ] IAM and service accounts
+- [ ] Projects and folders
+- [ ] VPC and firewall rules
+- [ ] Compute Engine
+- [ ] Cloud Storage
+- [ ] Cloud SQL and Spanner
+- [ ] GKE and Autopilot
+- [ ] Cloud Run and Functions
+- [ ] Cloud Logging and Monitoring
+- [ ] BigQuery
+
 ### Layer 6: Containers, Kubernetes, Slurm and CI/CD
 - [ ] 6.1 Docker crash course
 - [ ] 6.2 Docker project
@@ -79,6 +163,54 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] Lab 6 and self-check
 - [ ] Deliverable: an image built, scanned and pushed by CI, running on kind
 
+#### Topics: Docker
+- [ ] Images vs containers
+- [ ] Writing a Dockerfile
+- [ ] Layer caching
+- [ ] Multi-stage builds
+- [ ] Volumes and bind mounts
+- [ ] Networks and ports
+- [ ] Docker Compose
+- [ ] Image size and slimming
+- [ ] Non-root containers
+- [ ] Registries and tags
+
+#### Topics: Kubernetes
+- [ ] Pods and Deployments
+- [ ] Services and Endpoints
+- [ ] ConfigMaps and Secrets
+- [ ] Ingress and TLS
+- [ ] Requests and limits
+- [ ] Liveness and readiness
+- [ ] Rolling update and rollback
+- [ ] HPA and autoscaling
+- [ ] StatefulSets and PVCs
+- [ ] kubectl debug and events
+
+#### Topics: OpenShift
+- [ ] Projects vs namespaces
+- [ ] Routes vs Ingress
+- [ ] BuildConfig and S2I
+- [ ] ImageStreams
+- [ ] DeploymentConfig
+- [ ] Operators and OLM
+- [ ] SCC and security context
+- [ ] oc CLI essentials
+- [ ] Templates and Helm
+- [ ] Integrated registry
+
+#### Topics: CI/CD
+- [ ] Pipeline as code
+- [ ] Build once, promote many
+- [ ] Caching the build
+- [ ] Test gates that block
+- [ ] Artifacts and versioning
+- [ ] Environments and approvals
+- [ ] Secrets in the pipeline
+- [ ] GitOps with Argo CD
+- [ ] Blue-green and canary
+- [ ] Automatic rollback
+
 ### Layer 7: Security
 - [ ] 7.1 CS50 Cybersecurity
 - [ ] 7.2 The Big IAM Challenge
@@ -87,6 +219,18 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] 7.5 GPU time-slicing and MIG
 - [ ] Lab 7 and self-check
 - [ ] Deliverable: a non-root pod behind a network policy, from a scanned image
+
+#### Topics: Security (DevSecOps)
+- [ ] Secrets management
+- [ ] Vault and sealed secrets
+- [ ] SAST and dependency scan
+- [ ] Container image scanning
+- [ ] IAM and least privilege
+- [ ] Network policies
+- [ ] TLS everywhere
+- [ ] Signed images and SBOM
+- [ ] Audit logging
+- [ ] Compliance as code
 
 ### Layer 8: AI infrastructure and inference
 - [ ] 8.1 Training vs inference
@@ -107,6 +251,30 @@ Track: starting out / already in DevOps, focusing on the AI rows
 - [ ] 9.6 Monitoring stage of the DevOps and AIOps project
 - [ ] Lab 9 and self-check
 - [ ] Deliverable: your own dashboard, and TTFT vs inter-token latency explained
+
+#### Topics: Monitoring & Logging
+- [ ] Metrics, logs and traces
+- [ ] Prometheus and PromQL
+- [ ] Exporters and scraping
+- [ ] Grafana dashboards
+- [ ] Alertmanager rules
+- [ ] Structured logging
+- [ ] ELK and Loki
+- [ ] Log retention and cost
+- [ ] Distributed tracing
+- [ ] Golden signals
+
+#### Topics: SRE
+- [ ] SLI, SLO and SLA
+- [ ] Error budgets
+- [ ] Alerts that matter
+- [ ] On-call and escalation
+- [ ] Incident command
+- [ ] Blameless postmortems
+- [ ] Runbooks
+- [ ] Chaos engineering
+- [ ] Capacity planning
+- [ ] Toil reduction
 
 ### Habits to keep
 - [ ] Reviewing an inference project's merged pull requests weekly
