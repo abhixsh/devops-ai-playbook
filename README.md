@@ -1,6 +1,6 @@
 # DevOps and AI Infrastructure Roadmap 2027
 
-**New here? Start with the visual roadmap:** open [`roadmap.html`](roadmap.html) in a browser (download or clone the repo first; GitHub shows only its source).
+**New here?** Open `index.html` in a browser and choose **Learning path: start here**.
 
 A layer-by-layer study plan for engineers who want to work in DevOps now and move into AI infrastructure next.
 
