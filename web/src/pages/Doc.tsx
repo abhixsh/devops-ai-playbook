@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react"
 import { articleHtml, pages } from "@/content"
+import { withPreviews } from "@/lib/youtube"
 import { setTick, useTicks } from "@/progress"
 
 export function Doc({ id, anchor, dark }: { id: string; anchor: string; dark: boolean }) {
@@ -9,7 +10,7 @@ export function Doc({ id, anchor, dark }: { id: string; anchor: string; dark: bo
   // Set the HTML once per page and theme, so ticking a box does not redraw diagrams.
   useEffect(() => {
     const el = ref.current!
-    el.innerHTML = articleHtml(id)!
+    el.innerHTML = withPreviews(articleHtml(id)!)
     el.querySelectorAll<HTMLInputElement>('input[type="checkbox"]').forEach((box, i) => {
       box.disabled = false
       box.dataset.tick = `page:${id}:${i}`

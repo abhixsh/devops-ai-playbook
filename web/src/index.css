@@ -26,3 +26,9 @@ body { @apply bg-background text-foreground antialiased; }
 .rich a { @apply text-accent underline underline-offset-2; }
 .rich small { @apply block text-muted; }
 .rich ul:not([class]) { @apply list-disc pl-5 space-y-1; }
+
+.yt-row { @apply mt-2 flex flex-wrap gap-2; }
+.yt { @apply relative block aspect-video w-56 max-w-full overflow-hidden rounded-xl border border-border bg-slate-800 no-underline! transition hover:scale-[1.02]; }
+.yt img { @apply absolute inset-0 m-0! size-full object-cover; }
+.yt-play { @apply absolute top-1/2 left-1/2 grid h-8 w-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-lg bg-red-600 text-xs text-white; }
+.yt-title { @apply absolute inset-x-0 bottom-0 truncate bg-black/75 px-2 py-1 text-xs font-medium text-white; }

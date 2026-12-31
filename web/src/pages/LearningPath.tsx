@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react"
 import { AnimatedCircularProgressBar } from "@/components/ui/animated-circular-progress-bar"
-import { BlurFade } from "@/components/ui/blur-fade"
 import { BorderBeam } from "@/components/ui/border-beam"
 import { DotPattern } from "@/components/ui/dot-pattern"
-import { MagicCard } from "@/components/ui/magic-card"
+import { Road } from "@/components/Road"
 import { breaks, referenceHtml, steps, type Step } from "@/content"
 import { setTick, useTicks } from "@/progress"
 import { cn } from "@/lib/utils"
+import { withPreviews } from "@/lib/youtube"
 
 const day = (s: string) => new Date(s + "T00:00:00")
 const short = (s: string) => day(s).toLocaleDateString("en-GB", { day: "numeric", month: "short" })
@@ -77,30 +77,11 @@ export function LearningPath({ anchor }: { anchor: string }) {
         ))}
       </div>
 
-      <ol className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-        {steps.map((s, i) => (
-          <li key={s.id} className="contents">
-            <BlurFade delay={i * 0.04} className="h-full">
-              <a href={`#learning-path--${s.id}`} onClick={() => setOpenId(s.id)} aria-current={s.id === openId}>
-                <MagicCard className={cn("h-full rounded-2xl", s.id === openId && "ring-2 ring-accent")} gradientColor="var(--line)">
-                  <div className="p-4">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="grid size-7 place-items-center rounded-full bg-accent font-bold text-white">{s.number}</span>
-                      <span className={cn("font-semibold text-muted", info[i].status === "Overdue" && "text-orange-500", info[i].status === "Done" && "text-emerald-500")}>{info[i].status}</span>
-                    </div>
-                    <h2 className="mt-3 font-semibold leading-snug">{s.title}</h2>
-                    <p className="text-xs text-muted">{short(s.start)} – {short(s.end)}</p>
-                    {s.exam && <p className="mt-1 text-xs font-semibold text-accent">{s.exam}</p>}
-                    <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-border">
-                      <div className="h-full bg-accent transition-all" style={{ width: `${info[i].percent}%` }} />
-                    </div>
-                  </div>
-                </MagicCard>
-              </a>
-            </BlurFade>
-          </li>
-        ))}
-      </ol>
+      <Road
+        selected={openId}
+        onSelect={setOpenId}
+        stops={steps.map((s, i) => ({ id: s.id, number: s.number, title: s.title, dates: `${short(s.start)} – ${short(s.end)}`, exam: s.exam, status: info[i].status, percent: info[i].percent }))}
+      />
       <p className="text-center text-xs text-muted">{breaks.map((b) => b.label).join(" · ")}</p>
 
       <StepPanel key={open.id} step={open} ticks={ticks} />
@@ -133,7 +114,7 @@ function StepPanel({ step, ticks }: { step: Step; ticks: Record<string, boolean>
       </div>
 
       <div className="rich mt-4">
-        {current.html && <div dangerouslySetInnerHTML={{ __html: current.html }} />}
+        {current.html && <div dangerouslySetInnerHTML={{ __html: withPreviews(current.html) }} />}
         {current.groups.map((g) => (
           <div key={g.title} className="mb-5">
             {g.title && (
@@ -143,7 +124,7 @@ function StepPanel({ step, ticks }: { step: Step; ticks: Record<string, boolean>
               {g.items.map((item) => (
                 <li key={item.key} className={cn("flex gap-2 rounded-xl border border-border p-3 text-sm", ticks[item.key] && "opacity-50")}>
                   <input type="checkbox" className="check mt-1 shrink-0" aria-label="Done" checked={!!ticks[item.key]} onChange={(e) => setTick(item.key, e.target.checked)} />
-                  <div className="min-w-0 break-words" dangerouslySetInnerHTML={{ __html: item.html }} />
+                  <div className="min-w-0 break-words" dangerouslySetInnerHTML={{ __html: withPreviews(item.html) }} />
                 </li>
               ))}
             </ul>
