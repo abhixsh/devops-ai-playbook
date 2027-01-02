@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react"
 import { articleHtml, pages } from "@/content"
 import { withPreviews } from "@/lib/youtube"
-import { setTick, useTicks } from "@/progress"
+import { setTick, useTicks } from "@/store"
 
 export function Doc({ id, anchor, dark }: { id: string; anchor: string; dark: boolean }) {
   const ref = useRef<HTMLDivElement>(null)

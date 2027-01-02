@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@fontsource-variable/geist";
 @plugin "@tailwindcss/typography";
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -9,9 +10,13 @@
   --color-border: var(--line);
   --color-ring: var(--acc);
   --color-accent: var(--acc);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-on-ink: var(--on-ink);
+  --font-sans: "Geist Variable", system-ui, sans-serif;
 }
-:root { --bg: #ffffff; --fg: #0f172a; --mute: #64748b; --line: #e2e8f0; --acc: #6d5cf0; }
-.dark { --bg: #0b0f1a; --fg: #e5e9f5; --mute: #94a0b8; --line: #222b40; --acc: #9e8bff; color-scheme: dark; }
+:root { --bg: #f2f2f3; --card: #ffffff; --fg: #111114; --mute: #6b6b74; --line: #e8e8eb; --acc: #f2590d; --ink: #0d0d0f; --on-ink: #ffffff; }
+.dark { --bg: #0c0c0e; --card: #17171a; --fg: #ececef; --mute: #9b9ba5; --line: #29292f; --acc: #ff7a33; --ink: #f4f4f5; --on-ink: #0d0d0f; color-scheme: dark; }
 
 body { @apply bg-background text-foreground antialiased; }
 .doc { @apply prose prose-slate dark:prose-invert max-w-none prose-a:text-accent prose-headings:scroll-mt-20 break-words; }

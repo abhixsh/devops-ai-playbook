@@ -4,7 +4,7 @@ import { BorderBeam } from "@/components/ui/border-beam"
 import { DotPattern } from "@/components/ui/dot-pattern"
 import { Road } from "@/components/Road"
 import { breaks, referenceHtml, steps, type Step } from "@/content"
-import { setTick, useTicks } from "@/progress"
+import { setTick, useTicks } from "@/store"
 import { cn } from "@/lib/utils"
 import { withPreviews } from "@/lib/youtube"
 
@@ -100,7 +100,7 @@ function StepPanel({ step, ticks }: { step: Step; ticks: Record<string, boolean>
   const current = step.tabs[tab]
   const next = steps[step.number]
   return (
-    <section id="step-panel" className="scroll-mt-20 rounded-3xl border border-border p-4 sm:p-6">
+    <section id="step-panel" className="scroll-mt-20 rounded-3xl border border-border bg-card p-4 sm:p-6">
       <h2 className="text-2xl font-bold">Step {step.number}: {step.title}</h2>
       <p className="mt-1 text-sm text-muted">{short(step.start)} – deadline {short(step.end)} 2027{step.exam && ` · ${step.exam}`}</p>
       <p className="rich mt-3"><b>Done when:</b> <span dangerouslySetInnerHTML={{ __html: step.doneWhen }} /></p>
@@ -134,6 +134,7 @@ function StepPanel({ step, ticks }: { step: Step; ticks: Record<string, boolean>
       </div>
 
       {step.interview && <p className="rich mt-4 text-sm"><b>Interview practice:</b> <span dangerouslySetInnerHTML={{ __html: step.interview }} /></p>}
+      <a className="mt-4 mr-3 inline-block rounded-full bg-ink px-5 py-2 text-sm font-semibold text-on-ink" href={`#study--${step.id}`}>▶ Study this step</a>
       {next && <a className="mt-4 inline-block rounded-full bg-accent px-5 py-2 text-sm font-semibold text-white" href={`#learning-path--${next.id}`}>Next: Step {next.number} →</a>}
     </section>
   )
