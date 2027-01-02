@@ -31,7 +31,8 @@ export function LearningPath({ anchor }: { anchor: string }) {
   const today = new Date()
   today.setHours(0, 0, 0, 0)
   const info = steps.map((s) => summary(s, ticks, today))
-  const focus = steps.find((_, i) => info[i].percent < 100) ?? steps[steps.length - 1]
+  const focus =
+    steps.find((s, i) => info[i].percent < 100 && day(s.end) >= today) ?? steps.find((_, i) => info[i].percent < 100) ?? steps[steps.length - 1]
   const [openId, setOpenId] = useState(() => steps.find((s) => s.id === anchor)?.id ?? focus.id)
 
   useEffect(() => {
@@ -52,7 +53,7 @@ export function LearningPath({ anchor }: { anchor: string }) {
         <div className="relative flex flex-wrap items-center justify-between gap-6">
           <div className="max-w-md">
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Your 2027 learning path</h1>
-            <p className="mt-2 text-muted">About 6–7 hours a week, built around four exams.</p>
+            <p className="mt-2 text-muted">Terraform only until 16 January, then the A to Z plan. <a className="underline" href="#certifications">Exam content and prices</a></p>
             <p className="mt-4 text-sm">
               Focus now: <b>Step {focus.number}, {focus.title}</b>
               <br />
@@ -70,7 +71,7 @@ export function LearningPath({ anchor }: { anchor: string }) {
         {steps.filter((s) => s.exam).map((s) => (
           <a key={s.id} href={`#learning-path--${s.id}`} className="relative overflow-hidden rounded-2xl border border-border p-4">
             <p className="text-sm font-semibold">{s.exam.replace(" exam", "")}</p>
-            <p className="text-2xl font-bold text-accent">{day(s.end).toLocaleDateString("en-GB", { month: "short" })}</p>
+            <p className="text-2xl font-bold text-accent">{s.number === 1 ? short(s.end) : day(s.end).toLocaleDateString("en-GB", { month: "short" })}</p>
             <p className="text-xs text-muted">{Math.max(0, Math.ceil((+day(s.end) - +today) / DAY))} days to go</p>
             {s === nextExam && <BorderBeam size={70} borderWidth={2} />}
           </a>
